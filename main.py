@@ -158,6 +158,8 @@ d.line([(bx, by + 30), (bx + 146, by + 30)], fill=(140, 104, 62), width=5)
 
 # Revision pass: checked at thumbnail size; the cloud, the drops
 # and her face all read before any detail does, so nothing moves.
+# The joke needs no caption: sunshine on one side, betrayal on
+# the other, and exactly one drop already on her forehead.
 os.makedirs("/output", exist_ok=True)
 img.save("/output/entry.png")
-print("wrote /output/entry.png", img.size)
+print("wrote /output/entry.png", img.size)  # 1024x1024, under the cap
